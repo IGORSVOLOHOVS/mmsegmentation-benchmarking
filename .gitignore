@@ -127,3 +127,7 @@ practicum_work/dataset/
 submit_files/
 submit_sources/
 
+
+# Synthetic demo samples (practicum_work/make_demo_data.py)
+!demo_data/**/*.png
+!demo_data/**/*.jpg
